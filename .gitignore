@@ -26,3 +26,4 @@ backups
 .vscode
 old_results/
 logs
+/LOCAL_TMLR_CONTEXT.md
