@@ -1,0 +1,36 @@
+metric,method,meets_target_holm,meets_target_unadjusted
+coverage,CQR,15,15
+coverage,CQR-r,15,15
+coverage,CREDO (adaptive),15,15
+coverage,CREDO (fixed),15,15
+coverage,EPICScore,15,14
+coverage,UACQR-P,15,15
+coverage,UACQR-S,15,15
+outlier_coverage_iforest,CQR,7,5
+outlier_coverage_iforest,CQR-r,7,6
+outlier_coverage_iforest,CREDO (adaptive),15,14
+outlier_coverage_iforest,CREDO (fixed),15,14
+outlier_coverage_iforest,EPICScore,11,10
+outlier_coverage_iforest,UACQR-P,7,7
+outlier_coverage_iforest,UACQR-S,9,6
+outlier_coverage_lof,CQR,7,5
+outlier_coverage_lof,CQR-r,7,5
+outlier_coverage_lof,CREDO (adaptive),13,12
+outlier_coverage_lof,CREDO (fixed),13,12
+outlier_coverage_lof,EPICScore,11,9
+outlier_coverage_lof,UACQR-P,9,4
+outlier_coverage_lof,UACQR-S,10,6
+q4_coverage_iforest,CQR,3,3
+q4_coverage_iforest,CQR-r,2,2
+q4_coverage_iforest,CREDO (adaptive),15,15
+q4_coverage_iforest,CREDO (fixed),14,14
+q4_coverage_iforest,EPICScore,7,5
+q4_coverage_iforest,UACQR-P,5,4
+q4_coverage_iforest,UACQR-S,3,2
+q4_coverage_knn,CQR,1,0
+q4_coverage_knn,CQR-r,0,0
+q4_coverage_knn,CREDO (adaptive),13,13
+q4_coverage_knn,CREDO (fixed),13,12
+q4_coverage_knn,EPICScore,2,2
+q4_coverage_knn,UACQR-P,1,1
+q4_coverage_knn,UACQR-S,1,0

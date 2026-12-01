@@ -34,7 +34,7 @@ build-backend = "poetry.core.masonry.api"
 [tool.poetry]
 name = "credo"
 version = "0.1.0"
-description = "Epistemic-Aware Conformalized Credal Envelopes for Regression."
+description = "Epistemic-Aware Conformalized Predictive Envelopes for Regression."
 authors = ["Anonymous <anonymous@example.com>"]
 license = "MIT"
 readme = "README.md"

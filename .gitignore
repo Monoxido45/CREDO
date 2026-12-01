@@ -26,4 +26,9 @@ backups
 .vscode
 old_results/
 logs
-/LOCAL_TMLR_CONTEXT.md
+
+# Backup (2026-12-01) of everything removed when the repo was replaced by CREDO.zip:
+# old_results/, results/, logs/, backups/, previous paper_results/, rebutal_images_and_tables/,
+# old code and unused .sh scripts, main.tex, LOCAL_TMLR_CONTEXT.md, CREDO___TMLR.pdf, credal_CP_results_data.zip
+backup_pre_credo_*.zip
+CREDO.zip

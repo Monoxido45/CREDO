@@ -1,0 +1,106 @@
+dataset,component,n_train,n_test,train,calibrate,predict_per_1000
+qsar_fish_toxicity,QNN training (shared),508.0,182.0,1.4763203859329224,,
+qsar_fish_toxicity,"CREDO (fixed), dropout B=1000",508.0,182.0,0.0,0.25581419467926025,1.2215755798004486
+qsar_fish_toxicity,"CREDO (adaptive), dropout B=1000",508.0,182.0,0.0,0.2722057104110718,1.2215755798004486
+qsar_fish_toxicity,CREDO dropout draws only (calib + test),508.0,182.0,0.0,0.24942052364349365,1.2215755798004486
+qsar_fish_toxicity,"CQR, CQR-r, UACQR-S/P (epoch ensemble, jointly)",508.0,182.0,0.0,0.12860727310180664,0.6420094888288896
+qsar_fish_toxicity,EPICScore (MDN fit in calibration),508.0,182.0,0.0,0.9223545789718628,4.553267588982216
+qsar_fish_toxicity,"CREDO tuning stage (D_fit/D_tune, all configurations)",508.0,182.0,1.083448886871338,,
+concrete,QNN training (shared),576.0,206.0,2.550443649291992,,
+concrete,"CREDO (fixed), dropout B=1000",576.0,206.0,0.0,0.24796080589294434,1.163359405924973
+concrete,"CREDO (adaptive), dropout B=1000",576.0,206.0,0.0,0.2671924829483032,1.163359405924973
+concrete,CREDO dropout draws only (calib + test),576.0,206.0,0.0,0.24091410636901855,1.163359405924973
+concrete,"CQR, CQR-r, UACQR-S/P (epoch ensemble, jointly)",576.0,206.0,0.0,0.15696370601654053,0.7003620990271706
+concrete,EPICScore (MDN fit in calibration),576.0,206.0,0.0,1.3877742290496826,4.55621550384077
+concrete,"CREDO tuning stage (D_fit/D_tune, all configurations)",576.0,206.0,1.6941779851913452,,
+airfoil,QNN training (shared),841.0,301.0,5.7982017993927,,
+airfoil,"CREDO (fixed), dropout B=1000",841.0,301.0,0.0,0.32287847995758057,1.0286494346948163
+airfoil,"CREDO (adaptive), dropout B=1000",841.0,301.0,0.0,0.3504295349121094,1.0286494346948163
+airfoil,CREDO dropout draws only (calib + test),841.0,301.0,0.0,0.3118404150009155,1.0286494346948163
+airfoil,"CQR, CQR-r, UACQR-S/P (epoch ensemble, jointly)",841.0,301.0,0.0,0.16071677207946777,0.49309001808546704
+airfoil,EPICScore (MDN fit in calibration),841.0,301.0,0.0,1.829155445098877,4.60030470179561
+airfoil,"CREDO tuning stage (D_fit/D_tune, all configurations)",841.0,301.0,3.969143033027649,,
+winered,QNN training (shared),895.0,320.0,2.549370765686035,,
+winered,"CREDO (fixed), dropout B=1000",895.0,320.0,0.0,0.2698991298675537,0.793750211596489
+winered,"CREDO (adaptive), dropout B=1000",895.0,320.0,0.0,0.3053776025772095,0.793750211596489
+winered,CREDO dropout draws only (calib + test),895.0,320.0,0.0,0.25706708431243896,0.793750211596489
+winered,"CQR, CQR-r, UACQR-S/P (epoch ensemble, jointly)",895.0,320.0,0.0,0.1524118185043335,0.42922794818878174
+winered,EPICScore (MDN fit in calibration),895.0,320.0,0.0,2.5203622579574585,4.507367312908173
+winered,"CREDO tuning stage (D_fit/D_tune, all configurations)",895.0,320.0,1.4958423376083374,,
+communities,QNN training (shared),1116.0,399.0,3.1273019313812256,,
+communities,"CREDO (fixed), dropout B=1000",1116.0,399.0,0.0,0.27715468406677246,0.5640780417841478
+communities,"CREDO (adaptive), dropout B=1000",1116.0,399.0,0.0,0.33141911029815674,0.5640780417841478
+communities,CREDO dropout draws only (calib + test),1116.0,399.0,0.0,0.2618143558502197,0.5640780417841478
+communities,"CQR, CQR-r, UACQR-S/P (epoch ensemble, jointly)",1116.0,399.0,0.0,0.15887761116027832,0.3318526691063902
+communities,EPICScore (MDN fit in calibration),1116.0,399.0,0.0,2.2762675285339355,4.550508687968241
+communities,"CREDO tuning stage (D_fit/D_tune, all configurations)",1116.0,399.0,1.7483450174331665,,
+star,QNN training (shared),1209.0,433.0,3.4605231285095215,,
+star,"CREDO (fixed), dropout B=1000",1209.0,433.0,0.0,0.30414140224456787,0.6953023597770145
+star,"CREDO (adaptive), dropout B=1000",1209.0,433.0,0.0,0.3552262783050537,0.6953023597770145
+star,CREDO dropout draws only (calib + test),1209.0,433.0,0.0,0.28760087490081787,0.6953023597770145
+star,"CQR, CQR-r, UACQR-S/P (epoch ensemble, jointly)",1209.0,433.0,0.0,0.14090991020202637,0.2907930290451226
+star,EPICScore (MDN fit in calibration),1209.0,433.0,0.0,1.802549958229065,4.52225863520598
+star,"CREDO tuning stage (D_fit/D_tune, all configurations)",1209.0,433.0,1.7865989208221436,,
+abalone,QNN training (shared),2338.0,836.0,6.710347414016724,,
+abalone,"CREDO (fixed), dropout B=1000",2338.0,836.0,0.0,0.31755709648132324,0.3502772470410361
+abalone,"CREDO (adaptive), dropout B=1000",2338.0,836.0,0.0,0.40996670722961426,0.3502772470410361
+abalone,CREDO dropout draws only (calib + test),2338.0,836.0,0.0,0.2837311029434204,0.3502772470410361
+abalone,"CQR, CQR-r, UACQR-S/P (epoch ensemble, jointly)",2338.0,836.0,0.0,0.19205248355865479,0.19347952883779718
+abalone,EPICScore (MDN fit in calibration),2338.0,836.0,0.0,8.134115099906921,4.493358460339634
+abalone,"CREDO tuning stage (D_fit/D_tune, all configurations)",2338.0,836.0,4.478381514549255,,
+winewhite,QNN training (shared),2742.0,980.0,7.647033929824829,,
+winewhite,"CREDO (fixed), dropout B=1000",2742.0,980.0,0.0,0.3382464647293091,0.3094287551179224
+winewhite,"CREDO (adaptive), dropout B=1000",2742.0,980.0,0.0,0.4783003330230713,0.3094287551179224
+winewhite,CREDO dropout draws only (calib + test),2742.0,980.0,0.0,0.303802490234375,0.3094287551179224
+winewhite,"CQR, CQR-r, UACQR-S/P (epoch ensemble, jointly)",2742.0,980.0,0.0,0.19452643394470215,0.16078742182984646
+winewhite,EPICScore (MDN fit in calibration),2742.0,980.0,0.0,8.120325207710266,4.534766747027027
+winewhite,"CREDO tuning stage (D_fit/D_tune, all configurations)",2742.0,980.0,4.328563213348389,,
+cycle,QNN training (shared),5357.0,1914.0,36.19761872291565,,
+cycle,"CREDO (fixed), dropout B=1000",5357.0,1914.0,0.0,0.3975672721862793,0.17102254221805585
+cycle,"CREDO (adaptive), dropout B=1000",5357.0,1914.0,0.0,0.5665953159332275,0.17102254221805585
+cycle,CREDO dropout draws only (calib + test),5357.0,1914.0,0.0,0.3241082429885864,0.17102254221805585
+cycle,"CQR, CQR-r, UACQR-S/P (epoch ensemble, jointly)",5357.0,1914.0,0.0,0.26964032649993896,0.10460459451067534
+cycle,EPICScore (MDN fit in calibration),5357.0,1914.0,0.0,15.439807653427124,4.484726094651496
+cycle,"CREDO tuning stage (D_fit/D_tune, all configurations)",5357.0,1914.0,25.211860418319702,,
+electric,QNN training (shared),5599.0,2000.0,27.187305450439453,,
+electric,"CREDO (fixed), dropout B=1000",5599.0,2000.0,0.0,0.4455314874649048,0.18835335969924927
+electric,"CREDO (adaptive), dropout B=1000",5599.0,2000.0,0.0,0.8642294406890869,0.18835335969924927
+electric,CREDO dropout draws only (calib + test),5599.0,2000.0,0.0,0.3696378469467163,0.18835335969924927
+electric,"CQR, CQR-r, UACQR-S/P (epoch ensemble, jointly)",5599.0,2000.0,0.0,0.23569977283477783,0.08388572931289673
+electric,EPICScore (MDN fit in calibration),5599.0,2000.0,0.0,21.53289544582367,4.523680329322815
+electric,"CREDO tuning stage (D_fit/D_tune, all configurations)",5599.0,2000.0,22.198566436767578,,
+meps19,QNN training (shared),8839.0,3157.0,7.5753819942474365,,
+meps19,"CREDO (fixed), dropout B=1000",8839.0,3157.0,0.0,0.5031708478927612,0.11171360426701282
+meps19,"CREDO (adaptive), dropout B=1000",8839.0,3157.0,0.0,1.575182318687439,0.11171360426701282
+meps19,CREDO dropout draws only (calib + test),8839.0,3157.0,0.0,0.369376540184021,0.11171360426701282
+meps19,"CQR, CQR-r, UACQR-S/P (epoch ensemble, jointly)",8839.0,3157.0,0.0,1.6920464038848877,0.43598175199869355
+meps19,EPICScore (MDN fit in calibration),8839.0,3157.0,0.0,16.804229497909546,4.48004275060055
+meps19,"CREDO tuning stage (D_fit/D_tune, all configurations)",8839.0,3157.0,4.937491536140442,,
+superconductivity,QNN training (shared),11906.0,4253.0,28.420977354049683,,
+superconductivity,"CREDO (fixed), dropout B=1000",11906.0,4253.0,0.0,0.6056088209152222,0.09580628888174811
+superconductivity,"CREDO (adaptive), dropout B=1000",11906.0,4253.0,0.0,1.3958078622817993,0.09580628888174811
+superconductivity,CREDO dropout draws only (calib + test),11906.0,4253.0,0.0,0.4415065050125122,0.09580628888174811
+superconductivity,"CQR, CQR-r, UACQR-S/P (epoch ensemble, jointly)",11906.0,4253.0,0.0,0.40384936332702637,0.05989601100273141
+superconductivity,EPICScore (MDN fit in calibration),11906.0,4253.0,0.0,24.97156536579132,4.537078820198753
+superconductivity,"CREDO tuning stage (D_fit/D_tune, all configurations)",11906.0,4253.0,19.924830555915833,,
+homes,QNN training (shared),12102.0,4323.0,10.800298810005188,,
+homes,"CREDO (fixed), dropout B=1000",12102.0,4323.0,0.0,0.5656039714813232,0.08733830130985426
+homes,"CREDO (adaptive), dropout B=1000",12102.0,4323.0,0.0,1.0520168542861938,0.08733830130985426
+homes,CREDO dropout draws only (calib + test),12102.0,4323.0,0.0,0.399696946144104,0.08733830130985426
+homes,"CQR, CQR-r, UACQR-S/P (epoch ensemble, jointly)",12102.0,4323.0,0.0,0.33117222785949707,0.0423604130000393
+homes,EPICScore (MDN fit in calibration),12102.0,4323.0,0.0,27.453758120536804,4.465678293562145
+homes,"CREDO tuning stage (D_fit/D_tune, all configurations)",12102.0,4323.0,10.393789410591125,,
+protein,QNN training (shared),25608.0,9146.0,54.0306361913681,,
+protein,"CREDO (fixed), dropout B=1000",25608.0,9146.0,0.0,0.8786914348602295,0.05271571380628581
+protein,"CREDO (adaptive), dropout B=1000",25608.0,9146.0,0.0,2.2651243209838867,0.05271571380628581
+protein,CREDO dropout draws only (calib + test),25608.0,9146.0,0.0,0.536730170249939,0.05271571380628581
+protein,"CQR, CQR-r, UACQR-S/P (epoch ensemble, jointly)",25608.0,9146.0,0.0,0.5155231952667236,0.02362641833580846
+protein,EPICScore (MDN fit in calibration),25608.0,9146.0,0.0,52.4701566696167,4.455575360632453
+protein,"CREDO tuning stage (D_fit/D_tune, all configurations)",25608.0,9146.0,39.180466532707214,,
+WEC,QNN training (shared),30243.0,10802.0,27.912123680114746,,
+WEC,"CREDO (fixed), dropout B=1000",30243.0,10802.0,0.0,1.0540964603424072,0.05414440242962978
+WEC,"CREDO (adaptive), dropout B=1000",30243.0,10802.0,0.0,3.928169369697571,0.05414440242962978
+WEC,CREDO dropout draws only (calib + test),30243.0,10802.0,0.0,0.6415151357650757,0.05414440242962978
+WEC,"CQR, CQR-r, UACQR-S/P (epoch ensemble, jointly)",30243.0,10802.0,0.0,0.9541352987289429,0.04583969091490626
+WEC,EPICScore (MDN fit in calibration),30243.0,10802.0,0.0,63.843114376068115,4.500819662945554
+WEC,"CREDO tuning stage (D_fit/D_tune, all configurations)",30243.0,10802.0,24.673331022262573,,

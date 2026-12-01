@@ -248,7 +248,9 @@ def parse_args():
     parser.add_argument("--alpha", type=float, default=0.1)
     parser.add_argument("--n_rep", type=int, default=15)
     parser.add_argument("--n_mcmc", type=int, default=1000)
-    parser.add_argument("--n_predict_samples", type=int, default=500)
+    # Must equal --n_mcmc for conformal validity (calibration and test envelopes from the same
+    # procedure); the default follows --n_mcmc. Until the TMLR revision the default was 500.
+    parser.add_argument("--n_predict_samples", type=int, default=None)
     parser.add_argument("--seed_initial", type=int, default=125)
     parser.add_argument("--prop_test", type=float, default=0.2)
     parser.add_argument("--prop_train", type=float, default=0.7)
@@ -272,7 +274,10 @@ def parse_args():
     parser.add_argument("--iforest_max_samples", default="auto")
     parser.add_argument("--iforest_max_features", type=float, default=1.0)
     parser.add_argument("--iforest_bootstrap", action="store_true")
-    return parser.parse_args()
+    args = parser.parse_args()
+    if args.n_predict_samples is None:
+        args.n_predict_samples = args.n_mcmc
+    return args
 
 
 def main():

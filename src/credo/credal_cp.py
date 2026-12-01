@@ -16,6 +16,22 @@ from sklearn.preprocessing import StandardScaler
 from sklearn.neighbors import NearestNeighbors
 import jax.random as jr
 import jax.numpy as jnp
+import warnings
+
+
+def conformal_threshold(scores, alpha):
+    """Split-conformal threshold: the k-th smallest score, k = ceil((n + 1)(1 - alpha)).
+
+    Returns +inf when k > n, so that the interval is the whole real line.
+    (Until the TMLR revision this was np.quantile(scores, k / n), whose linear interpolation
+    returns a value between the k-th and (k+1)-th order statistics.)
+    """
+    scores = np.asarray(scores, dtype=float).ravel()
+    n = scores.shape[0]
+    k = int(np.ceil((n + 1) * (1 - alpha)))
+    if k > n:
+        return np.inf
+    return np.partition(scores, k - 1)[k - 1]
 
 class CredalCPRegressor(BaseEstimator):
     """
@@ -325,6 +341,9 @@ class CredalCPRegressor(BaseEstimator):
             gamma_quantiles = self.gamma * np.ones(len(X_calib))
 
         self.rng = np.random.default_rng(random_seed_calib)
+        # predict() reuses this number of endpoint draws by default: the conformal guarantee
+        # needs the same envelope procedure for calibration and test points.
+        self.N_samples_MC = N_samples_MC
         # For this, use mixture quantile to derive the vector of quantiles to be used for each x
         if self.base_model_type == "MDN" and self.nn_type == "MC_Dropout":
             # obtaining samples from posterior for each x_calib
@@ -368,8 +387,7 @@ class CredalCPRegressor(BaseEstimator):
                 # with lower and upper quantiles, we can compute the modified nonconformity scores
                 self.nc_scores = np.maximum(q_low_raw - y_calib, y_calib - q_upp_raw)
                 n = len(self.nc_scores)
-                self.cutoff = np.quantile(self.nc_scores, 
-                                          q=np.ceil((n + 1) * (1 - self.alpha)) / n)
+                self.cutoff = conformal_threshold(self.nc_scores, self.alpha)
         
         elif self.base_model_type == "MDN" and self.nn_type == "Ensemble":
             # obtaining samples from posterior for each x_calib
@@ -409,10 +427,7 @@ class CredalCPRegressor(BaseEstimator):
                 self.nc_scores = np.maximum(q_low_array - y_calib, 
                                             y_calib - q_upp_array)
                 n = len(self.nc_scores)
-                self.cutoff = np.quantile(
-                    self.nc_scores,
-                    q=np.ceil((n + 1) * (1 - self.alpha)) / n
-                    )
+                self.cutoff = conformal_threshold(self.nc_scores, self.alpha)
         
         elif self.base_model_type == "QNN" and self.nn_type == "MC_Dropout":
             if self.nc_type == "Quantile":
@@ -431,8 +446,7 @@ class CredalCPRegressor(BaseEstimator):
                 # with lower and upper quantiles, we can compute the modified nonconformity scores
                 self.nc_scores = np.maximum(q_low_raw - y_calib, y_calib - q_upp_raw)
                 n = len(self.nc_scores)
-                self.cutoff = np.quantile(self.nc_scores, 
-                                          q=np.ceil((n + 1) * (1 - self.alpha)) / n)
+                self.cutoff = conformal_threshold(self.nc_scores, self.alpha)
                                           
         elif self.base_model_type == "QNN" and self.nn_type == "Ensemble":
             if self.nc_type == "Quantile":
@@ -450,8 +464,7 @@ class CredalCPRegressor(BaseEstimator):
                 # with lower and upper quantiles, we can compute the modified nonconformity scores
                 self.nc_scores = np.maximum(q_low_raw - y_calib, y_calib - q_upp_raw)
                 n = len(self.nc_scores)
-                self.cutoff = np.quantile(self.nc_scores, 
-                                          q=np.ceil((n + 1) * (1 - self.alpha)) / n)    
+                self.cutoff = conformal_threshold(self.nc_scores, self.alpha)    
         
         elif self.base_model_type == "GP":
             if self.nc_type == "Quantile":
@@ -477,8 +490,7 @@ class CredalCPRegressor(BaseEstimator):
                 # with lower and upper quantiles, we can compute the modified nonconformity scores
                 self.nc_scores = np.maximum(q_low_raw - y_calib, y_calib - q_upp_raw)
                 n = len(self.nc_scores)
-                self.cutoff = np.quantile(self.nc_scores, 
-                                          q=np.ceil((n + 1) * (1 - self.alpha)) / n)
+                self.cutoff = conformal_threshold(self.nc_scores, self.alpha)
         
         elif self.base_model_type == "BART":
             # obtaining samples from the posterior for each x_calib
@@ -510,8 +522,7 @@ class CredalCPRegressor(BaseEstimator):
                 # with lower and upper quantiles, we can compute the modified nonconformity scores
                 self.nc_scores = np.maximum(q_low_raw - y_calib, y_calib - q_upp_raw)
                 n = len(self.nc_scores)
-                self.cutoff = np.quantile(self.nc_scores, 
-                                          q=np.ceil((n + 1) * (1 - self.alpha)) / n)
+                self.cutoff = conformal_threshold(self.nc_scores, self.alpha)
         
         # saving adaptive gamma quantiles for use in prediction
         self.gamma_quantiles = gamma_quantiles
@@ -574,7 +585,7 @@ class CredalCPRegressor(BaseEstimator):
     def predict(
             self,
             X_test,
-            n_samples=500,
+            n_samples=None,
             conformalize = True,
             disentangle=False,
             random_seed_test = 45,
@@ -593,6 +604,19 @@ class CredalCPRegressor(BaseEstimator):
         y_pred : array-like, shape (n_samples,)
             Predicted values.
         """
+        # Use the same number of endpoint draws as calibrate(). (Until the TMLR revision the
+        # default was 500 while the experiments calibrated with 1000, so calibration and test
+        # envelopes came from different procedures.)
+        if n_samples is None:
+            n_samples = self.N_samples_MC
+        elif n_samples != self.N_samples_MC and self.base_model_type in ("MDN", "QNN", "GP") \
+                and not (self.base_model_type in ("MDN", "QNN") and self.nn_type == "Ensemble"):
+            warnings.warn(
+                f"predict() uses n_samples={n_samples} endpoint draws but calibrate() used "
+                f"N_samples_MC={self.N_samples_MC}; the conformal guarantee requires the same "
+                "envelope procedure for calibration and test points."
+            )
+
         if self.adaptive_gamma:
             gamma_quantiles = self.compute_gamma(
                 X_test, 
@@ -785,6 +809,7 @@ class CredalCPRegressor(BaseEstimator):
                     X_test,
                     quantiles=[self.alpha / 2, 1 - self.alpha / 2],
                     key=jr.PRNGKey(random_seed_test),
+                    n_MC=n_samples,
                 )
 
                 if disentangle:

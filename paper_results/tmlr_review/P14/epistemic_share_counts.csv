@@ -1,0 +1,9 @@
+variant,detector,outliers_higher,inliers_higher,median_diff
+credo_adaptive_dropout,isolation_forest,13,1,0.06982518660427088
+credo_adaptive_dropout,lof,10,2,0.017861176913923506
+credo_adaptive_epoch,isolation_forest,13,1,0.05670053832014533
+credo_adaptive_epoch,lof,11,0,0.028651827088555973
+credo_fixed_dropout,isolation_forest,10,2,0.031224950279874028
+credo_fixed_dropout,lof,9,3,0.007970236945569323
+credo_fixed_epoch,isolation_forest,12,2,0.02657141089028019
+credo_fixed_epoch,lof,12,0,0.011893065649436268

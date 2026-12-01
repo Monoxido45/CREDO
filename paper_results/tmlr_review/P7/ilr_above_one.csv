@@ -1,0 +1,15 @@
+metric,method,above_one
+ilr_iforest,CQR,12
+ilr_iforest,CQR-r,12
+ilr_iforest,CREDO (adaptive),15
+ilr_iforest,CREDO (fixed),14
+ilr_iforest,EPICScore,13
+ilr_iforest,UACQR-P,12
+ilr_iforest,UACQR-S,12
+ilr_lof,CQR,11
+ilr_lof,CQR-r,11
+ilr_lof,CREDO (adaptive),13
+ilr_lof,CREDO (fixed),12
+ilr_lof,EPICScore,12
+ilr_lof,UACQR-P,11
+ilr_lof,UACQR-S,11

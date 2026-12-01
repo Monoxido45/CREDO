@@ -1,0 +1,631 @@
+dataset,metric,method,mean,relative_gap,mark
+WEC,interval_score,CQR,74924.4803548417,0.08744352352294382,
+WEC,interval_score,CQR-r,76912.6910299061,0.11630013769975811,
+WEC,interval_score,CREDO (adaptive),87940.01138599338,0.27634913698874586,
+WEC,interval_score,CREDO (fixed),100742.80999479728,0.4621671815607784,
+WEC,interval_score,EPICScore,68899.65201329453,0.0,best
+WEC,interval_score,UACQR-P,77065.16917256064,0.11851318432915359,
+WEC,interval_score,UACQR-S,76424.87390243087,0.10922002752182713,
+WEC,interval_score_outlier_iforest,CQR,296287.0572107733,0.16007460017718111,
+WEC,interval_score_outlier_iforest,CQR-r,306591.69497760205,0.20042110957202297,
+WEC,interval_score_outlier_iforest,CREDO (adaptive),255403.45178277383,0.0,best
+WEC,interval_score_outlier_iforest,CREDO (fixed),260028.46903294712,0.01810867166394825,
+WEC,interval_score_outlier_iforest,EPICScore,260044.3743300721,0.018170946848617753,
+WEC,interval_score_outlier_iforest,UACQR-P,328769.43953533884,0.28725527098578274,
+WEC,interval_score_outlier_iforest,UACQR-S,305603.6728564748,0.19655263358146535,
+WEC,interval_score_outlier_lof,CQR,132712.7584178873,0.07195178653137879,
+WEC,interval_score_outlier_lof,CQR-r,135548.7632664588,0.09485885665997418,
+WEC,interval_score_outlier_lof,CREDO (adaptive),128544.40191075554,0.03828300247483907,
+WEC,interval_score_outlier_lof,CREDO (fixed),136655.85222698998,0.10380107143448547,
+WEC,interval_score_outlier_lof,EPICScore,123804.7830932016,0.0,best
+WEC,interval_score_outlier_lof,UACQR-P,142404.12459803716,0.15023120302899584,
+WEC,interval_score_outlier_lof,UACQR-S,135627.55460231513,0.09549527258743495,
+WEC,interval_score_q4_iforest,CQR,148809.0101950583,0.09310641301939171,
+WEC,interval_score_q4_iforest,CQR-r,153743.003853005,0.12935005244840814,
+WEC,interval_score_q4_iforest,CREDO (adaptive),154174.8101401569,0.13252197208586236,
+WEC,interval_score_q4_iforest,CREDO (fixed),158823.33108337704,0.16666861446610737,
+WEC,interval_score_q4_iforest,EPICScore,136134.05650417536,0.0,best
+WEC,interval_score_q4_iforest,UACQR-P,159946.33133027947,0.17491783788411364,
+WEC,interval_score_q4_iforest,UACQR-S,152515.7518616635,0.12033502694445675,
+WEC,interval_score_q4_knn,CQR,198596.44048676867,0.08031550846003621,
+WEC,interval_score_q4_knn,CQR-r,204620.4580966724,0.11308467406675282,
+WEC,interval_score_q4_knn,CREDO (adaptive),183831.88886167444,0.0,best
+WEC,interval_score_q4_knn,CREDO (fixed),189165.31503597775,0.02901251903208424,
+WEC,interval_score_q4_knn,EPICScore,183848.5428198726,9.059341282546818e-05,not_worse
+WEC,interval_score_q4_knn,UACQR-P,217589.5289979685,0.1836332115463124,
+WEC,interval_score_q4_knn,UACQR-S,203800.6658116554,0.10862520683235011,
+WEC,width,CQR,38811.1200897056,0.2533200561989626,
+WEC,width,CQR-r,37576.81135019169,0.21346076084240395,
+WEC,width,CREDO (adaptive),69035.27510477629,1.229342896418463,
+WEC,width,CREDO (fixed),82826.9287420663,1.6747141217737904,
+WEC,width,EPICScore,40629.45969087626,0.3120393481405652,
+WEC,width,UACQR-P,30966.64726439548,0.0,best
+WEC,width,UACQR-S,37922.46795402879,0.2246229832452964,
+abalone,interval_score,CQR,8.47313271450654,0.02736311159100624,
+abalone,interval_score,CQR-r,8.479792718701624,0.028170633774785347,
+abalone,interval_score,CREDO (adaptive),8.495353566783605,0.03005737883628168,
+abalone,interval_score,CREDO (fixed),8.644957205841987,0.048196745385470585,
+abalone,interval_score,EPICScore,8.497083715310124,0.030267158481380063,
+abalone,interval_score,UACQR-P,8.247456638174196,0.0,best
+abalone,interval_score,UACQR-S,8.44578464852768,0.024047172244046955,
+abalone,interval_score_outlier_iforest,CQR,7.410841884385974,0.0192676980672708,not_worse
+abalone,interval_score_outlier_iforest,CQR-r,7.4106056413242065,0.019235205818008305,not_worse
+abalone,interval_score_outlier_iforest,CREDO (adaptive),8.388058668953738,0.15367152398314543,
+abalone,interval_score_outlier_iforest,CREDO (fixed),8.347900163037432,0.14814822871903055,
+abalone,interval_score_outlier_iforest,EPICScore,7.531393113563544,0.03584799701034869,
+abalone,interval_score_outlier_iforest,UACQR-P,7.270751244681223,0.0,best
+abalone,interval_score_outlier_iforest,UACQR-S,7.43529246144649,0.022630566117309403,not_worse
+abalone,interval_score_outlier_lof,CQR,10.708336619195483,0.01667908576249677,not_worse
+abalone,interval_score_outlier_lof,CQR-r,10.684787649541008,0.014443281473710767,not_worse
+abalone,interval_score_outlier_lof,CREDO (adaptive),10.796173440171575,0.025018556403172854,not_worse
+abalone,interval_score_outlier_lof,CREDO (fixed),10.793265364692324,0.02474245567672817,not_worse
+abalone,interval_score_outlier_lof,EPICScore,10.654820046286437,0.01159807436425786,not_worse
+abalone,interval_score_outlier_lof,UACQR-P,10.532661455472317,0.0,best
+abalone,interval_score_outlier_lof,UACQR-S,10.610669871763944,0.0074063347256925205,not_worse
+abalone,interval_score_q4_iforest,CQR,8.969262212178354,0.030854867334468405,
+abalone,interval_score_q4_iforest,CQR-r,8.9707800072929,0.031029310498736917,
+abalone,interval_score_q4_iforest,CREDO (adaptive),9.113687537354975,0.04745395273332487,
+abalone,interval_score_q4_iforest,CREDO (fixed),9.204547962467068,0.057896719290835286,
+abalone,interval_score_q4_iforest,EPICScore,9.009645138568969,0.03549615613194068,
+abalone,interval_score_q4_iforest,UACQR-P,8.700800177012901,0.0,best
+abalone,interval_score_q4_iforest,UACQR-S,8.921471537392716,0.025362191510019727,
+abalone,interval_score_q4_knn,CQR,10.642615319575992,0.02207005470783696,
+abalone,interval_score_q4_knn,CQR-r,10.646023169458456,0.022397329650246878,
+abalone,interval_score_q4_knn,CREDO (adaptive),10.602597603012164,0.01822692888495392,
+abalone,interval_score_q4_knn,CREDO (fixed),10.660234017586593,0.023762077119513503,
+abalone,interval_score_q4_knn,EPICScore,10.670986152954136,0.0247946649988402,
+abalone,interval_score_q4_knn,UACQR-P,10.412804162057393,0.0,best
+abalone,interval_score_q4_knn,UACQR-S,10.559220867277288,0.014061217606820442,
+abalone,width,CQR,6.24999129844054,0.018883638623572452,
+abalone,width,CQR-r,6.2752454338068056,0.0230006084085852,
+abalone,width,CREDO (adaptive),6.622732151872056,0.07964845234462814,
+abalone,width,CREDO (fixed),6.967522605518408,0.13585674691641758,
+abalone,width,EPICScore,6.37752669054044,0.03967466346683146,
+abalone,width,UACQR-P,6.134156111176504,0.0,best
+abalone,width,UACQR-S,6.322780985838839,0.03074993059251585,
+airfoil,interval_score,CQR,9.575384868253288,0.01339734895998368,
+airfoil,interval_score,CQR-r,9.605479456270173,0.016582367226504635,
+airfoil,interval_score,CREDO (adaptive),9.90442786716718,0.04822115054927778,
+airfoil,interval_score,CREDO (fixed),10.307969955245618,0.09092945813995357,
+airfoil,interval_score,EPICScore,9.448796050315496,0.0,best
+airfoil,interval_score,UACQR-P,9.625084972941751,0.01865728942475897,
+airfoil,interval_score,UACQR-S,9.604833975858742,0.01651405371777881,
+airfoil,interval_score_outlier_iforest,CQR,13.621623652343748,0.06151983684235196,not_worse
+airfoil,interval_score_outlier_iforest,CQR-r,13.828237236554555,0.07762103180989399,not_worse
+airfoil,interval_score_outlier_iforest,CREDO (adaptive),13.256301223607691,0.033050616517062315,not_worse
+airfoil,interval_score_outlier_iforest,CREDO (fixed),12.83218945098877,0.0,best
+airfoil,interval_score_outlier_iforest,EPICScore,13.1108882779257,0.02171872757968485,not_worse
+airfoil,interval_score_outlier_iforest,UACQR-P,13.617002782767166,0.06115973698610899,not_worse
+airfoil,interval_score_outlier_iforest,UACQR-S,13.930082724700853,0.08555775130233023,not_worse
+airfoil,interval_score_outlier_lof,CQR,11.451438234418374,0.018090887461291727,not_worse
+airfoil,interval_score_outlier_lof,CQR-r,11.493545184136844,0.021834408661826954,not_worse
+airfoil,interval_score_outlier_lof,CREDO (adaptive),11.455718220472582,0.018471399909689046,not_worse
+airfoil,interval_score_outlier_lof,CREDO (fixed),11.774795838362593,0.046839017017408446,not_worse
+airfoil,interval_score_outlier_lof,EPICScore,11.247952786389872,0.0,best
+airfoil,interval_score_outlier_lof,UACQR-P,11.411101815380055,0.014504775410116855,not_worse
+airfoil,interval_score_outlier_lof,UACQR-S,11.524495963753829,0.02458608980814514,not_worse
+airfoil,interval_score_q4_iforest,CQR,12.110551841389976,0.026135960669007696,
+airfoil,interval_score_q4_iforest,CQR-r,12.147712205878562,0.02928458567080039,
+airfoil,interval_score_q4_iforest,CREDO (adaptive),12.751718135624037,0.08046245213687664,
+airfoil,interval_score_q4_iforest,CREDO (fixed),12.789750275309244,0.08368494329196996,
+airfoil,interval_score_q4_iforest,EPICScore,11.80209280794943,0.0,best
+airfoil,interval_score_q4_iforest,UACQR-P,12.11837321931966,0.026798671770924765,
+airfoil,interval_score_q4_iforest,UACQR-S,12.19381978283886,0.03319131456292035,
+airfoil,interval_score_q4_knn,CQR,11.487260775502987,0.024644401447977193,
+airfoil,interval_score_q4_knn,CQR-r,11.485538725857475,0.02449079750681382,
+airfoil,interval_score_q4_knn,CREDO (adaptive),11.89999955951493,0.06146000897733317,
+airfoil,interval_score_q4_knn,CREDO (fixed),11.965524950136013,0.06730476395980589,
+airfoil,interval_score_q4_knn,EPICScore,11.210973054915202,0.0,best
+airfoil,interval_score_q4_knn,UACQR-P,11.465657450692431,0.02271742109535868,not_worse
+airfoil,interval_score_q4_knn,UACQR-S,11.558724552407284,0.031018850530518227,
+airfoil,width,CQR,7.273115054903255,0.0378382913784161,
+airfoil,width,CQR-r,7.24441190150667,0.03374249041096111,
+airfoil,width,CREDO (adaptive),8.097286138259292,0.15544351314334337,
+airfoil,width,CREDO (fixed),8.587185644930722,0.2253497999424552,
+airfoil,width,EPICScore,7.23702598969537,0.03268855656877023,
+airfoil,width,UACQR-P,7.007946339350602,0.0,best
+airfoil,width,UACQR-S,7.254787230100743,0.03522299954896835,
+communities,interval_score,CQR,0.5508338339350278,0.03760281486886674,
+communities,interval_score,CQR-r,0.5546397676330403,0.04477203228975579,
+communities,interval_score,CREDO (adaptive),0.5522120761745748,0.04019900257416631,
+communities,interval_score,CREDO (fixed),0.5524102579862926,0.04057231661739635,
+communities,interval_score,EPICScore,0.5551454630366813,0.045724608079328544,
+communities,interval_score,UACQR-P,0.5308715686210265,0.0,best
+communities,interval_score,UACQR-S,0.5485120493604164,0.0332292813970283,
+communities,interval_score_outlier_iforest,CQR,0.5947067216485739,0.08325262441292747,
+communities,interval_score_outlier_iforest,CQR-r,0.6031125181972201,0.09856370269763337,
+communities,interval_score_outlier_iforest,CREDO (adaptive),0.6351731998064478,0.15696192862887792,
+communities,interval_score_outlier_iforest,CREDO (fixed),0.6323065760590135,0.15174040079915296,
+communities,interval_score_outlier_iforest,EPICScore,0.6169893701921243,0.12384025632460349,
+communities,interval_score_outlier_iforest,UACQR-P,0.5490009516209363,0.0,best
+communities,interval_score_outlier_iforest,UACQR-S,0.6007711777680186,0.09429897342478122,
+communities,interval_score_outlier_lof,CQR,0.494990301835537,0.08013781827066424,
+communities,interval_score_outlier_lof,CQR-r,0.5008109293276657,0.09283923859546683,
+communities,interval_score_outlier_lof,CREDO (adaptive),0.5166398903512208,0.1273802374030657,
+communities,interval_score_outlier_lof,CREDO (fixed),0.5224466733522714,0.14005144711902862,
+communities,interval_score_outlier_lof,EPICScore,0.5181270154817281,0.13062535167703238,
+communities,interval_score_outlier_lof,UACQR-P,0.4582658744677902,0.0,best
+communities,interval_score_outlier_lof,UACQR-S,0.498448948162025,0.08768506653676034,
+communities,interval_score_q4_iforest,CQR,0.7138028032383322,0.053888492148066236,
+communities,interval_score_q4_iforest,CQR-r,0.7194072728944323,0.06216316695791679,
+communities,interval_score_q4_iforest,CREDO (adaptive),0.7256288554463362,0.0713489732123247,
+communities,interval_score_q4_iforest,CREDO (fixed),0.7238757292950154,0.06876058399925533,
+communities,interval_score_q4_iforest,EPICScore,0.7247234746330652,0.0700122308854676,
+communities,interval_score_q4_iforest,UACQR-P,0.6773039164546133,0.0,best
+communities,interval_score_q4_iforest,UACQR-S,0.708228982621021,0.04565906886865023,
+communities,interval_score_q4_knn,CQR,0.7078957191058994,0.046677506017176684,
+communities,interval_score_q4_knn,CQR-r,0.7155108761804043,0.057937093269292195,
+communities,interval_score_q4_knn,CREDO (adaptive),0.7219292833561133,0.0674271950370482,
+communities,interval_score_q4_knn,CREDO (fixed),0.7196648023180662,0.06407898808882706,
+communities,interval_score_q4_knn,EPICScore,0.7184752909839929,0.06232020537136762,
+communities,interval_score_q4_knn,UACQR-P,0.6763264855089781,0.0,best
+communities,interval_score_q4_knn,UACQR-S,0.7038545591612142,0.040702344565908044,
+communities,width,CQR,0.3918175403949909,0.02941580896182394,
+communities,width,CQR-r,0.403152004039538,0.059194659724955745,
+communities,width,CREDO (adaptive),0.4169200596051394,0.09536724669900254,
+communities,width,CREDO (fixed),0.4305876537501438,0.1312758930274902,
+communities,width,EPICScore,0.4083076391010711,0.07273997531299647,
+communities,width,UACQR-P,0.3806212581776287,0.0,best
+communities,width,UACQR-S,0.406842574012222,0.06889083379141248,
+concrete,interval_score,CQR,26.940962751414595,0.019085676693449072,
+concrete,interval_score,CQR-r,27.11333809739928,0.025606054147252033,
+concrete,interval_score,CREDO (adaptive),26.722367072040843,0.010816940052804425,not_worse
+concrete,interval_score,CREDO (fixed),27.42973881318848,0.037574425156539526,
+concrete,interval_score,EPICScore,26.992566150618885,0.021037659088548377,
+concrete,interval_score,UACQR-P,26.43640605255872,0.0,best
+concrete,interval_score,UACQR-S,26.907722570609348,0.0178283128619523,
+concrete,interval_score_outlier_iforest,CQR,28.342018703455093,0.05457393285721235,
+concrete,interval_score_outlier_iforest,CQR-r,28.42806964917552,0.057775789619921136,
+concrete,interval_score_outlier_iforest,CREDO (adaptive),29.46530802018125,0.09637023695505653,
+concrete,interval_score_outlier_iforest,CREDO (fixed),29.46020115115568,0.09618021622967232,
+concrete,interval_score_outlier_iforest,EPICScore,29.03673167128872,0.08042340372097634,
+concrete,interval_score_outlier_iforest,UACQR-P,26.87532644265782,0.0,best
+concrete,interval_score_outlier_iforest,UACQR-S,28.4885262425304,0.06002530995538091,
+concrete,interval_score_outlier_lof,CQR,27.346656036865475,0.06504213054325647,
+concrete,interval_score_outlier_lof,CQR-r,27.56880920138154,0.07369410171385082,
+concrete,interval_score_outlier_lof,CREDO (adaptive),27.717213385111773,0.07947384706218541,
+concrete,interval_score_outlier_lof,CREDO (fixed),27.72057323152609,0.0796046995502766,
+concrete,interval_score_outlier_lof,EPICScore,27.9786224041961,0.08965467568903729,
+concrete,interval_score_outlier_lof,UACQR-P,25.676595556756517,0.0,best
+concrete,interval_score_outlier_lof,UACQR-S,27.174599089695903,0.0583412053061374,
+concrete,interval_score_q4_iforest,CQR,34.21902334157471,0.019464494192262594,not_worse
+concrete,interval_score_q4_iforest,CQR-r,34.37025934004373,0.023970167225179306,not_worse
+concrete,interval_score_q4_iforest,CREDO (adaptive),33.89528986356396,0.009819719029660279,not_worse
+concrete,interval_score_q4_iforest,CREDO (fixed),33.834657187544,0.008013330233194838,not_worse
+concrete,interval_score_q4_iforest,EPICScore,34.114241610704035,0.016342802108991528,not_worse
+concrete,interval_score_q4_iforest,UACQR-P,33.56568427494571,0.0,best
+concrete,interval_score_q4_iforest,UACQR-S,34.10849277757832,0.016171530965563452,not_worse
+concrete,interval_score_q4_knn,CQR,38.98897545129864,0.02372220548085413,not_worse
+concrete,interval_score_q4_knn,CQR-r,39.05158594882499,0.02536615113143914,
+concrete,interval_score_q4_knn,CREDO (adaptive),38.0858357297117,8.728095555188276e-06,not_worse
+concrete,interval_score_q4_knn,CREDO (fixed),38.08550331579949,0.0,best
+concrete,interval_score_q4_knn,EPICScore,38.23396313191227,0.0038980662768657304,not_worse
+concrete,interval_score_q4_knn,UACQR-P,38.155814450948576,0.001846139056272289,not_worse
+concrete,interval_score_q4_knn,UACQR-S,38.75686998373549,0.01762787962572321,not_worse
+concrete,width,CQR,19.722275201690938,0.014642732490262045,not_worse
+concrete,width,CQR-r,19.996346671347936,0.028742760099985,
+concrete,width,CREDO (adaptive),20.422180624358365,0.050650441706242555,
+concrete,width,CREDO (fixed),21.359442792725364,0.09886933318029034,
+concrete,width,EPICScore,20.496384063386248,0.054467951570873696,
+concrete,width,UACQR-P,19.437654821895865,0.0,best
+concrete,width,UACQR-S,19.81450637919057,0.019387707043248437,
+cycle,interval_score,CQR,16.181366789298217,0.014152482866676364,
+cycle,interval_score,CQR-r,16.173777792904783,0.01367684940288516,
+cycle,interval_score,CREDO (adaptive),16.729459647080272,0.04850370546727767,
+cycle,interval_score,CREDO (fixed),17.350697379946332,0.08743921675259503,
+cycle,interval_score,EPICScore,16.176656458797243,0.013857267176006438,
+cycle,interval_score,UACQR-P,15.955556055593142,0.0,best
+cycle,interval_score,UACQR-S,16.184572400407333,0.014353391634628121,
+cycle,interval_score_outlier_iforest,CQR,14.845780715433762,0.02217040311674734,
+cycle,interval_score_outlier_iforest,CQR-r,14.82621844203372,0.020823489992373156,
+cycle,interval_score_outlier_iforest,CREDO (adaptive),16.513890076791753,0.13702404746362196,
+cycle,interval_score_outlier_iforest,CREDO (fixed),17.01550140508016,0.17156128490991174,
+cycle,interval_score_outlier_iforest,EPICScore,14.867175645391052,0.023643499385531896,
+cycle,interval_score_outlier_iforest,UACQR-P,14.52378260040283,0.0,best
+cycle,interval_score_outlier_iforest,UACQR-S,14.820366314424,0.0204205558690298,
+cycle,interval_score_outlier_lof,CQR,17.950039796956382,0.015078700685316582,not_worse
+cycle,interval_score_outlier_lof,CQR-r,17.898398960176298,0.012158400001085257,not_worse
+cycle,interval_score_outlier_lof,CREDO (adaptive),18.352986643165007,0.03786543351273086,
+cycle,interval_score_outlier_lof,CREDO (fixed),18.72795090611776,0.05906974509905072,
+cycle,interval_score_outlier_lof,EPICScore,17.868470364377796,0.0104659313224571,not_worse
+cycle,interval_score_outlier_lof,UACQR-P,17.683397144317635,0.0,best
+cycle,interval_score_outlier_lof,UACQR-S,18.06077705839716,0.02134091718913833,
+cycle,interval_score_q4_iforest,CQR,16.334666490501448,0.02328071974673196,
+cycle,interval_score_q4_iforest,CQR-r,16.308339933917292,0.021631499801803455,
+cycle,interval_score_q4_iforest,CREDO (adaptive),17.695560442379996,0.10853354957261385,
+cycle,interval_score_q4_iforest,CREDO (fixed),18.26511179614615,0.14421293853065942,
+cycle,interval_score_q4_iforest,EPICScore,16.26950122763053,0.01919845965701339,
+cycle,interval_score_q4_iforest,UACQR-P,15.963035533928926,0.0,best
+cycle,interval_score_q4_iforest,UACQR-S,16.366745777895584,0.025290317941633722,
+cycle,interval_score_q4_knn,CQR,16.730577585984094,0.02513139127109465,
+cycle,interval_score_q4_knn,CQR-r,16.69654898418469,0.0230463593750736,
+cycle,interval_score_q4_knn,CREDO (adaptive),17.787519249253986,0.0898932963632384,
+cycle,interval_score_q4_knn,CREDO (fixed),18.17205611785396,0.11345499428292993,
+cycle,interval_score_q4_knn,EPICScore,16.663793545706813,0.02103933791715029,
+cycle,interval_score_q4_knn,UACQR-P,16.32042265844507,0.0,best
+cycle,interval_score_q4_knn,UACQR-S,16.76594358305485,0.027298369284525892,
+cycle,width,CQR,12.332369087077335,0.007098446378511314,
+cycle,width,CQR-r,12.32586265908332,0.006567111849194118,
+cycle,width,CREDO (adaptive),12.984106956062304,0.06032132599444684,
+cycle,width,CREDO (fixed),13.568532457214166,0.10804727468104347,
+cycle,width,EPICScore,12.295966474503144,0.004125699268144434,not_worse
+cycle,width,UACQR-P,12.24544544917538,0.0,best
+cycle,width,UACQR-S,12.319471131998846,0.006045160474619671,
+electric,interval_score,CQR,0.0322924943902933,0.049322132931587825,
+electric,interval_score,CQR-r,0.0321221134714452,0.043785723541352795,
+electric,interval_score,CREDO (adaptive),0.0331692594148688,0.0778120022661759,
+electric,interval_score,CREDO (fixed),0.0358904368767208,0.16623477022721023,
+electric,interval_score,EPICScore,0.0307746242806056,0.0,best
+electric,interval_score,UACQR-P,0.0307901249063544,0.0005036820468533598,not_worse
+electric,interval_score,UACQR-S,0.0321012385706063,0.04310740816539371,
+electric,interval_score_outlier_iforest,CQR,0.0357877924067901,0.054757808514821926,
+electric,interval_score_outlier_iforest,CQR-r,0.0362731584741227,0.06906278837186552,
+electric,interval_score_outlier_iforest,CREDO (adaptive),0.0362746214046849,0.06910590467857292,
+electric,interval_score_outlier_iforest,CREDO (fixed),0.0386275548131063,0.13845287241657167,
+electric,interval_score_outlier_iforest,EPICScore,0.0339298672338648,0.0,best
+electric,interval_score_outlier_iforest,UACQR-P,0.0351776327080139,0.036774841043401674,
+electric,interval_score_outlier_iforest,UACQR-S,0.0361108723636975,0.06427980147402046,
+electric,interval_score_outlier_lof,CQR,0.0305825869420809,0.067767149634399,
+electric,interval_score_outlier_lof,CQR-r,0.0301547647165708,0.052830070598269385,
+electric,interval_score_outlier_lof,CREDO (adaptive),0.0318588942985634,0.11232842467204329,
+electric,interval_score_outlier_lof,CREDO (fixed),0.0343660623307271,0.19986423936384523,
+electric,interval_score_outlier_lof,EPICScore,0.0292824361649966,0.022373400179148017,
+electric,interval_score_outlier_lof,UACQR-P,0.0286416256133674,0.0,best
+electric,interval_score_outlier_lof,UACQR-S,0.0302540899361552,0.05629793310458053,
+electric,interval_score_q4_iforest,CQR,0.0393608311004886,0.04259929297143428,
+electric,interval_score_q4_iforest,CQR-r,0.0401843411829854,0.0644126288629967,
+electric,interval_score_q4_iforest,CREDO (adaptive),0.0399159936848546,0.05730457489158658,
+electric,interval_score_q4_iforest,CREDO (fixed),0.0412630361792017,0.09298536498017107,
+electric,interval_score_q4_iforest,EPICScore,0.0377525971538972,0.0,best
+electric,interval_score_q4_iforest,UACQR-P,0.0390101468473333,0.033310282953772585,
+electric,interval_score_q4_iforest,UACQR-S,0.0399817785940345,0.05904710160866844,
+electric,interval_score_q4_knn,CQR,0.0402257348281126,0.0450188943201002,
+electric,interval_score_q4_knn,CQR-r,0.0410944654021724,0.06758752775452503,
+electric,interval_score_q4_knn,CREDO (adaptive),0.0405660442235646,0.05385974582179753,
+electric,interval_score_q4_knn,CREDO (fixed),0.0419581213627213,0.0900243284947071,
+electric,interval_score_q4_knn,EPICScore,0.0384928301744093,0.0,best
+electric,interval_score_q4_knn,UACQR-P,0.0399346701242172,0.03745736396297672,
+electric,interval_score_q4_knn,UACQR-S,0.040884830540127,0.06214145218420297,
+electric,width,CQR,0.0243584420385395,0.11439455118698039,
+electric,width,CQR-r,0.0230431560971543,0.05422044464874509,
+electric,width,CREDO (adaptive),0.0271593392632931,0.24253511948612183,
+electric,width,CREDO (fixed),0.0299288200564498,0.3692383914206627,
+electric,width,EPICScore,0.0235975139377778,0.07958222090771838,
+electric,width,UACQR-P,0.0218580053290771,0.0,best
+electric,width,UACQR-S,0.0235544093650395,0.07761019408782577,
+homes,interval_score,CQR,425827.8994459866,0.029472529368623546,
+homes,interval_score,CQR-r,425638.13464167085,0.029013757988593625,
+homes,interval_score,CREDO (adaptive),454196.1459093807,0.09805500242503551,
+homes,interval_score,CREDO (fixed),496106.3083204808,0.19937612525362014,
+homes,interval_score,EPICScore,422783.61173524143,0.02211272374343065,
+homes,interval_score,UACQR-P,413636.9716510524,0.0,best
+homes,interval_score,UACQR-S,425175.5203627985,0.027895351485843767,
+homes,interval_score_outlier_iforest,CQR,479103.9793040486,0.034508315533500644,
+homes,interval_score_outlier_iforest,CQR-r,477491.1773946833,0.03102586274951369,
+homes,interval_score_outlier_iforest,CREDO (adaptive),523235.1872972708,0.12979890717050724,
+homes,interval_score_outlier_iforest,CREDO (fixed),549425.8330900099,0.18635122573220797,
+homes,interval_score_outlier_iforest,EPICScore,469128.835763396,0.012969423378116351,not_worse
+homes,interval_score_outlier_iforest,UACQR-P,463122.4052142804,0.0,best
+homes,interval_score_outlier_iforest,UACQR-S,476114.5947317944,0.028053467876387073,
+homes,interval_score_outlier_lof,CQR,583614.9134302996,0.019923185637829466,
+homes,interval_score_outlier_lof,CQR-r,583621.0107584131,0.0199338413050687,
+homes,interval_score_outlier_lof,CREDO (adaptive),623305.4828252929,0.08928627257333055,
+homes,interval_score_outlier_lof,CREDO (fixed),655728.2891408412,0.14594824460948863,
+homes,interval_score_outlier_lof,EPICScore,577073.8191024943,0.0084919942634345,not_worse
+homes,interval_score_outlier_lof,UACQR-P,572214.576203917,0.0,best
+homes,interval_score_outlier_lof,UACQR-S,582037.0440220323,0.017165707108123263,
+homes,interval_score_q4_iforest,CQR,759437.1414725945,0.02827119672141265,
+homes,interval_score_q4_iforest,CQR-r,758161.5867594862,0.026544106881181584,
+homes,interval_score_q4_iforest,CREDO (adaptive),819139.1583990355,0.10910720149278164,
+homes,interval_score_q4_iforest,CREDO (fixed),854520.4098067761,0.15701310408794922,
+homes,interval_score_q4_iforest,EPICScore,751262.9411944326,0.017203401583071543,
+homes,interval_score_q4_iforest,UACQR-P,738557.2443281685,0.0,best
+homes,interval_score_q4_iforest,UACQR-S,757064.5734882745,0.025058760579812933,
+homes,interval_score_q4_knn,CQR,775016.5075416281,0.02384821480381283,
+homes,interval_score_q4_knn,CQR-r,773426.3157703436,0.021747465993455783,
+homes,interval_score_q4_knn,CREDO (adaptive),825046.5545883642,0.08994122554216832,
+homes,interval_score_q4_knn,CREDO (fixed),853770.337552787,0.1278872481421538,
+homes,interval_score_q4_knn,EPICScore,766698.4704559678,0.012859536062195698,
+homes,interval_score_q4_knn,UACQR-P,756964.2612407492,0.0,best
+homes,interval_score_q4_knn,UACQR-S,772353.3720555097,0.020330036175731925,
+homes,width,CQR,313089.1783061532,0.05021265484965376,
+homes,width,CQR-r,315581.77343627013,0.058573707004914155,
+homes,width,CREDO (adaptive),373721.3476240032,0.25359455342912773,
+homes,width,CREDO (fixed),420545.31134500063,0.4106588106993898,
+homes,width,EPICScore,317601.21677332825,0.06534763946659905,
+homes,width,UACQR-P,298119.79208246584,0.0,best
+homes,width,UACQR-S,315525.82183909504,0.058386025412946685,
+meps19,interval_score,CQR,58.45512606762314,0.0023557475034119424,not_worse
+meps19,interval_score,CQR-r,58.55202010699461,0.0040172321976790215,
+meps19,interval_score,CREDO (adaptive),59.601857365336336,0.022019253245836534,
+meps19,interval_score,CREDO (fixed),61.6052754505352,0.056372743990656504,
+meps19,interval_score,EPICScore,58.36596870020686,0.0008269269247238586,not_worse
+meps19,interval_score,UACQR-P,62.79635746951945,0.07679675105028871,
+meps19,interval_score,UACQR-S,58.31774418734918,0.0,best
+meps19,interval_score_outlier_iforest,CQR,53.09393764299298,0.004059543833770718,not_worse
+meps19,interval_score_outlier_iforest,CQR-r,53.10013783300351,0.004176795637460984,not_worse
+meps19,interval_score_outlier_iforest,CREDO (adaptive),55.294732362691455,0.0456787764699067,
+meps19,interval_score_outlier_iforest,CREDO (fixed),57.75271806335482,0.09216174817851752,
+meps19,interval_score_outlier_iforest,EPICScore,53.09209096791454,0.004024621358264424,not_worse
+meps19,interval_score_outlier_iforest,UACQR-P,58.51828669827397,0.10663941791774456,
+meps19,interval_score_outlier_iforest,UACQR-S,52.87927192073288,0.0,best
+meps19,interval_score_outlier_lof,CQR,72.064054494387,0.0030142019248786678,not_worse
+meps19,interval_score_outlier_lof,CQR-r,72.12089117045333,0.003805275833843602,not_worse
+meps19,interval_score_outlier_lof,CREDO (adaptive),72.65860607220314,0.011289390998134197,not_worse
+meps19,interval_score_outlier_lof,CREDO (fixed),74.62263365664062,0.0386254543654323,
+meps19,interval_score_outlier_lof,EPICScore,72.23973210921338,0.005459348036451761,not_worse
+meps19,interval_score_outlier_lof,UACQR-P,81.09981022596361,0.1287771969087561,
+meps19,interval_score_outlier_lof,UACQR-S,71.84749164676761,0.0,best
+meps19,interval_score_q4_iforest,CQR,138.39039309335453,0.005894959662037458,
+meps19,interval_score_q4_iforest,CQR-r,138.6342208303689,0.007667229298724543,
+meps19,interval_score_q4_iforest,CREDO (adaptive),140.2536374348255,0.019438010229428704,
+meps19,interval_score_q4_iforest,CREDO (fixed),142.73134862236196,0.037447332548210754,
+meps19,interval_score_q4_iforest,EPICScore,138.37602172391215,0.005790500907622453,
+meps19,interval_score_q4_iforest,UACQR-P,155.21589893787078,0.12819168232071276,
+meps19,interval_score_q4_iforest,UACQR-S,137.57936826709144,0.0,best
+meps19,interval_score_q4_knn,CQR,148.39181895020943,0.006866198095657028,
+meps19,interval_score_q4_knn,CQR-r,148.65205701580769,0.00863196196028504,
+meps19,interval_score_q4_knn,CREDO (adaptive),149.65584328820458,0.015442839237340245,
+meps19,interval_score_q4_knn,CREDO (fixed),151.11796026091338,0.0253635758918076,
+meps19,interval_score_q4_knn,EPICScore,148.37842691700837,0.006775330649935851,
+meps19,interval_score_q4_knn,UACQR-P,166.32544857108547,0.12854922349536446,
+meps19,interval_score_q4_knn,UACQR-S,147.37987950223302,0.0,best
+meps19,width,CQR,29.660282656426745,0.3272846490309036,
+meps19,width,CQR-r,30.175615278701933,0.35034555801190725,
+meps19,width,CREDO (adaptive),38.035194785865386,0.7020582961720596,
+meps19,width,CREDO (fixed),42.04009078453869,0.8812756368015691,
+meps19,width,EPICScore,30.41364802850777,0.3609974192380323,
+meps19,width,UACQR-P,22.34658758246224,0.0,best
+meps19,width,UACQR-S,31.571925164131255,0.41282981339437796,
+protein,interval_score,CQR,13.860579627221002,0.007614288518364987,
+protein,interval_score,CQR-r,13.860004624873714,0.007572487915746606,
+protein,interval_score,CREDO (adaptive),14.82506944425475,0.07772922937300786,
+protein,interval_score,CREDO (fixed),15.772498314180178,0.14660390073356422,
+protein,interval_score,EPICScore,13.842614283701694,0.006308272657914005,
+protein,interval_score,UACQR-P,13.755838702527862,0.0,best
+protein,interval_score,UACQR-S,13.853965832191752,0.00713348940663705,
+protein,interval_score_outlier_iforest,CQR,13.237624956500088,0.009867961848406548,
+protein,interval_score_outlier_iforest,CQR-r,13.23340421305593,0.009545971038616763,
+protein,interval_score_outlier_iforest,CREDO (adaptive),14.666140049865614,0.118846092785585,
+protein,interval_score_outlier_iforest,CREDO (fixed),15.569919770242864,0.1877933689908331,
+protein,interval_score_outlier_iforest,EPICScore,13.14045259583676,0.0024549059464948897,not_worse
+protein,interval_score_outlier_iforest,UACQR-P,13.108273018455474,0.0,best
+protein,interval_score_outlier_iforest,UACQR-S,13.227469327265004,0.009093212251660487,
+protein,interval_score_outlier_lof,CQR,14.25483174397621,0.011218555543784925,
+protein,interval_score_outlier_lof,CQR-r,14.255231824391256,0.011246936709320421,
+protein,interval_score_outlier_lof,CREDO (adaptive),15.619794283520951,0.10804715881320526,
+protein,interval_score_outlier_lof,CREDO (fixed),16.394286552189364,0.16298859672485633,
+protein,interval_score_outlier_lof,EPICScore,14.282815551647406,0.013203689151822129,
+protein,interval_score_outlier_lof,UACQR-P,14.096687274800493,0.0,best
+protein,interval_score_outlier_lof,UACQR-S,14.25516588385961,0.011242258976860153,
+protein,interval_score_q4_iforest,CQR,13.103145457977464,0.013866263099348686,
+protein,interval_score_q4_iforest,CQR-r,13.09934372725574,0.013572101172160567,
+protein,interval_score_q4_iforest,CREDO (adaptive),14.920316346588583,0.15447130058120062,
+protein,interval_score_q4_iforest,CREDO (fixed),15.683353595262144,0.21351191234875722,
+protein,interval_score_q4_iforest,EPICScore,13.046843099208145,0.00950982347405449,
+protein,interval_score_q4_iforest,UACQR-P,12.9239387233595,0.0,best
+protein,interval_score_q4_iforest,UACQR-S,13.089426969079868,0.012804784149994086,
+protein,interval_score_q4_knn,CQR,18.013483119568892,0.011515692246136133,
+protein,interval_score_q4_knn,CQR-r,18.012329717839567,0.011450924985915822,
+protein,interval_score_q4_knn,CREDO (adaptive),18.13516795746501,0.018348691851117316,
+protein,interval_score_q4_knn,CREDO (fixed),18.296692160146403,0.027418801424333727,
+protein,interval_score_q4_knn,EPICScore,17.964814022354034,0.008782764070418558,
+protein,interval_score_q4_knn,UACQR-P,17.80840698533187,0.0,best
+protein,interval_score_q4_knn,UACQR-S,17.976859906194587,0.00945917964484222,
+protein,width,CQR,11.047769931178395,0.010397309966590829,
+protein,width,CQR-r,11.05724956258162,0.01126428983030614,
+protein,width,CREDO (adaptive),13.34421960212378,0.22042400172893317,
+protein,width,CREDO (fixed),14.652340273922984,0.34006096159786714,
+protein,width,EPICScore,11.060388727084698,0.01155138880043416,
+protein,width,UACQR-P,10.934084861670598,0.0,best
+protein,width,UACQR-S,11.07918233409304,0.013270198124315069,
+qsar_fish_toxicity,interval_score,CQR,3.986316876400748,0.020402101741570755,
+qsar_fish_toxicity,interval_score,CQR-r,4.019153173454029,0.028807411094908364,
+qsar_fish_toxicity,interval_score,CREDO (adaptive),3.9067005682726808,2.222461044398827e-05,not_worse
+qsar_fish_toxicity,interval_score,CREDO (fixed),3.945919849001758,0.010061425638757004,not_worse
+qsar_fish_toxicity,interval_score,EPICScore,3.9967208754407615,0.023065277504088932,
+qsar_fish_toxicity,interval_score,UACQR-P,3.906613745304036,0.0,best
+qsar_fish_toxicity,interval_score,UACQR-S,3.956366447897644,0.01273550594895978,
+qsar_fish_toxicity,interval_score_outlier_iforest,CQR,6.001307777004242,0.0035739567907306924,not_worse
+qsar_fish_toxicity,interval_score_outlier_iforest,CQR-r,6.043265096250523,0.01059030630269353,not_worse
+qsar_fish_toxicity,interval_score_outlier_iforest,CREDO (adaptive),5.998194047840417,0.003053260700240479,not_worse
+qsar_fish_toxicity,interval_score_outlier_iforest,CREDO (fixed),5.995525835494996,0.0026070665504731583,not_worse
+qsar_fish_toxicity,interval_score_outlier_iforest,EPICScore,6.142413352377299,0.027170460396993334,not_worse
+qsar_fish_toxicity,interval_score_outlier_iforest,UACQR-P,6.1912173743248,0.03533175577344938,not_worse
+qsar_fish_toxicity,interval_score_outlier_iforest,UACQR-S,5.979935745040122,0.0,best
+qsar_fish_toxicity,interval_score_outlier_lof,CQR,4.8166331001091,0.0,best
+qsar_fish_toxicity,interval_score_outlier_lof,CQR-r,4.954743495433855,0.028673638297595616,
+qsar_fish_toxicity,interval_score_outlier_lof,CREDO (adaptive),4.967035171858966,0.03122556122168807,not_worse
+qsar_fish_toxicity,interval_score_outlier_lof,CREDO (fixed),4.949147810287474,0.027511896261181557,not_worse
+qsar_fish_toxicity,interval_score_outlier_lof,EPICScore,5.1897918267163625,0.07747293988383919,
+qsar_fish_toxicity,interval_score_outlier_lof,UACQR-P,5.029979244073232,0.044293625760969624,not_worse
+qsar_fish_toxicity,interval_score_outlier_lof,UACQR-S,4.902523425462726,0.01783202572595366,not_worse
+qsar_fish_toxicity,interval_score_q4_iforest,CQR,5.759339184520695,0.027056853074590492,not_worse
+qsar_fish_toxicity,interval_score_q4_iforest,CQR-r,5.841060008828298,0.041630041066297974,
+qsar_fish_toxicity,interval_score_q4_iforest,CREDO (adaptive),5.6076147754426415,0.0,best
+qsar_fish_toxicity,interval_score_q4_iforest,CREDO (fixed),5.639498322918104,0.0056857592313741545,
+qsar_fish_toxicity,interval_score_q4_iforest,EPICScore,5.722916437251086,0.020561623154533137,not_worse
+qsar_fish_toxicity,interval_score_q4_iforest,UACQR-P,5.684198995730632,0.01365718284062134,not_worse
+qsar_fish_toxicity,interval_score_q4_iforest,UACQR-S,5.746101874967938,0.024696257690840495,not_worse
+qsar_fish_toxicity,interval_score_q4_knn,CQR,5.791668172233369,0.0278677809441068,
+qsar_fish_toxicity,interval_score_q4_knn,CQR-r,5.860246827337273,0.04003867678025386,
+qsar_fish_toxicity,interval_score_q4_knn,CREDO (adaptive),5.634643170655339,0.0,best
+qsar_fish_toxicity,interval_score_q4_knn,CREDO (fixed),5.668349322576477,0.005981949681689747,
+qsar_fish_toxicity,interval_score_q4_knn,EPICScore,5.773488078434546,0.02464129556638084,
+qsar_fish_toxicity,interval_score_q4_knn,UACQR-P,5.694621277510255,0.010644526199507398,not_worse
+qsar_fish_toxicity,interval_score_q4_knn,UACQR-S,5.78028962638091,0.02584839027324448,
+qsar_fish_toxicity,width,CQR,2.9542731442837136,0.025273044352339014,
+qsar_fish_toxicity,width,CQR-r,2.996319535210173,0.03986513828671745,
+qsar_fish_toxicity,width,CREDO (adaptive),2.963137711633709,0.028349470095632823,
+qsar_fish_toxicity,width,CREDO (fixed),2.993413084526953,0.03885646190687386,
+qsar_fish_toxicity,width,EPICScore,3.175585959377871,0.10207909870273602,
+qsar_fish_toxicity,width,UACQR-P,2.8814501274145137,0.0,best
+qsar_fish_toxicity,width,UACQR-S,2.930149509464925,0.016900997725790567,
+star,interval_score,CQR,1001.2518936854972,0.011939731480271831,
+star,interval_score,CQR-r,1024.3676368691124,0.03530222307476172,
+star,interval_score,CREDO (adaptive),1006.1828612748038,0.016923334557309433,
+star,interval_score,CREDO (fixed),1007.6298003741608,0.018385718971167586,
+star,interval_score,EPICScore,1011.4030715607176,0.022199267844740023,
+star,interval_score,UACQR-P,989.4382664675688,0.0,best
+star,interval_score,UACQR-S,1010.9038846217964,0.021694752347574786,
+star,interval_score_outlier_iforest,CQR,1055.0727901680027,0.03440826014451548,not_worse
+star,interval_score_outlier_iforest,CQR-r,1083.198530931207,0.06198313349852258,
+star,interval_score_outlier_iforest,CREDO (adaptive),1061.1432211260787,0.040359796364751954,not_worse
+star,interval_score_outlier_iforest,CREDO (fixed),1066.709459772812,0.045817015324213006,
+star,interval_score_outlier_iforest,EPICScore,1062.3446644570167,0.04153770836968551,not_worse
+star,interval_score_outlier_iforest,UACQR-P,1019.9771510144363,0.0,best
+star,interval_score_outlier_iforest,UACQR-S,1068.797743797662,0.04786439846683832,not_worse
+star,interval_score_outlier_lof,CQR,1050.7184224076705,0.012732281682592994,not_worse
+star,interval_score_outlier_lof,CQR-r,1075.274014688503,0.036400126909528874,not_worse
+star,interval_score_outlier_lof,CREDO (adaptive),1048.1871282460677,0.010292500236660285,not_worse
+star,interval_score_outlier_lof,CREDO (fixed),1053.3547082963423,0.015273259137889239,not_worse
+star,interval_score_outlier_lof,EPICScore,1064.060366395213,0.025591880494635788,not_worse
+star,interval_score_outlier_lof,UACQR-P,1037.5085710331716,0.0,best
+star,interval_score_outlier_lof,UACQR-S,1059.192792597866,0.02090028185800996,not_worse
+star,interval_score_q4_iforest,CQR,972.009430202908,0.009011293613373939,
+star,interval_score_q4_iforest,CQR-r,994.5934158027164,0.03245499263206719,
+star,interval_score_q4_iforest,CREDO (adaptive),990.3332793658836,0.028032683914135603,
+star,interval_score_q4_iforest,CREDO (fixed),988.8654528582535,0.02650898108035271,
+star,interval_score_q4_iforest,EPICScore,983.6609319281932,0.021106337615070858,
+star,interval_score_q4_iforest,UACQR-P,963.3285934016076,0.0,best
+star,interval_score_q4_iforest,UACQR-S,999.4476987524912,0.037494065470789595,
+star,interval_score_q4_knn,CQR,992.273798014323,0.014266681847643348,
+star,interval_score_q4_knn,CQR-r,1017.9649531389867,0.04052725903235865,
+star,interval_score_q4_knn,CREDO (adaptive),1003.6228487554514,0.02586727440622938,
+star,interval_score_q4_knn,CREDO (fixed),1003.6038220893012,0.02584782603060809,
+star,interval_score_q4_knn,EPICScore,998.6007428167704,0.02073385786685611,
+star,interval_score_q4_knn,UACQR-P,978.3164682159756,0.0,best
+star,interval_score_q4_knn,UACQR-S,1016.1084732159724,0.038629631850021884,
+star,width,CQR,823.235001635122,0.007476312286645026,not_worse
+star,width,CQR-r,841.7254792823786,0.030104988418583112,not_worse
+star,width,CREDO (adaptive),828.9876863310176,0.014516457022543117,not_worse
+star,width,CREDO (fixed),831.7274613152695,0.017869398032275274,not_worse
+star,width,EPICScore,838.0162194728437,0.025565590328364696,not_worse
+star,width,UACQR-P,817.1259131310444,0.0,best
+star,width,UACQR-S,828.2336736457721,0.01359369509181918,
+superconductivity,interval_score,CQR,39.32028729518164,0.021533918815676012,
+superconductivity,interval_score,CQR-r,39.34276512989656,0.022117888876994396,
+superconductivity,interval_score,CREDO (adaptive),40.80131458945502,0.060010738795001295,
+superconductivity,interval_score,CREDO (fixed),47.15366783224129,0.22504372172033493,
+superconductivity,interval_score,EPICScore,39.1248969324419,0.016457712697192095,
+superconductivity,interval_score,UACQR-P,38.49141626228912,0.0,best
+superconductivity,interval_score,UACQR-S,39.24096694830895,0.01947319061767505,
+superconductivity,interval_score_outlier_iforest,CQR,45.97829208019158,0.021982882393615233,
+superconductivity,interval_score_outlier_iforest,CQR-r,46.00297725551423,0.02253157234026726,
+superconductivity,interval_score_outlier_iforest,CREDO (adaptive),46.97556065231555,0.044149678151975014,
+superconductivity,interval_score_outlier_iforest,CREDO (fixed),52.553420525345615,0.16813160642118175,
+superconductivity,interval_score_outlier_iforest,EPICScore,45.67789936856885,0.0153059008141605,
+superconductivity,interval_score_outlier_iforest,UACQR-P,44.989297641174296,0.0,best
+superconductivity,interval_score_outlier_iforest,UACQR-S,45.83816886157653,0.018868292347496984,
+superconductivity,interval_score_outlier_lof,CQR,50.80024429911834,0.0228965344146681,
+superconductivity,interval_score_outlier_lof,CQR-r,50.670359246867385,0.020281212940277626,
+superconductivity,interval_score_outlier_lof,CREDO (adaptive),50.61938031000698,0.019254718312897268,
+superconductivity,interval_score_outlier_lof,CREDO (fixed),55.68290057523657,0.12121204947737918,
+superconductivity,interval_score_outlier_lof,EPICScore,50.5024739856417,0.016900732112746786,
+superconductivity,interval_score_outlier_lof,UACQR-P,49.66313071750483,0.0,best
+superconductivity,interval_score_outlier_lof,UACQR-S,50.4297698181315,0.015436785590249746,
+superconductivity,interval_score_q4_iforest,CQR,18.45406000303462,0.036216055528226265,
+superconductivity,interval_score_q4_iforest,CQR-r,18.394365407532295,0.0328641373986871,
+superconductivity,interval_score_q4_iforest,CREDO (adaptive),20.28585761403409,0.13907353484084162,
+superconductivity,interval_score_q4_iforest,CREDO (fixed),22.504725612140067,0.26366544818441473,
+superconductivity,interval_score_q4_iforest,EPICScore,18.17590018140135,0.020597071243366072,
+superconductivity,interval_score_q4_iforest,UACQR-P,17.80908518506538,0.0,best
+superconductivity,interval_score_q4_iforest,UACQR-S,18.31368743033063,0.02833397897879708,
+superconductivity,interval_score_q4_knn,CQR,21.06875021234788,0.029691058175934426,
+superconductivity,interval_score_q4_knn,CQR-r,21.00401826743827,0.026527419887949932,
+superconductivity,interval_score_q4_knn,CREDO (adaptive),22.16471068235179,0.08325383170086487,
+superconductivity,interval_score_q4_knn,CREDO (fixed),24.45192593403809,0.19503668873073843,
+superconductivity,interval_score_q4_knn,EPICScore,20.70914330999185,0.012116023677811283,
+superconductivity,interval_score_q4_knn,UACQR-P,20.46123450821309,0.0,best
+superconductivity,interval_score_q4_knn,UACQR-S,20.88203252465046,0.02056562209227719,
+superconductivity,width,CQR,29.001106400527146,0.023481432766990773,
+superconductivity,width,CQR-r,29.546764698247166,0.04273832347449624,
+superconductivity,width,CREDO (adaptive),32.555760463571275,0.14892914442289107,
+superconductivity,width,CREDO (fixed),42.58356655287387,0.5028216201803821,
+superconductivity,width,EPICScore,29.26312489468934,0.03272835804332086,
+superconductivity,width,UACQR-P,28.33574256654799,0.0,best
+superconductivity,width,UACQR-S,29.54680642852446,0.04273979618258528,
+winered,interval_score,CQR,2.752871526777744,0.019289113807032132,
+winered,interval_score,CQR-r,2.769853258709172,0.025576837125364627,
+winered,interval_score,CREDO (adaptive),2.724595262427978,0.008819432185317444,
+winered,interval_score,CREDO (fixed),2.736301463794708,0.013153816663879603,
+winered,interval_score,EPICScore,2.769516649644631,0.02545220292004169,
+winered,interval_score,UACQR-P,2.700775952070952,0.0,best
+winered,interval_score,UACQR-S,2.7343319301354665,0.012424569331189295,
+winered,interval_score_outlier_iforest,CQR,3.4908061005473137,0.03446522745075575,not_worse
+winered,interval_score_outlier_iforest,CQR-r,3.484763576760584,0.03267458638867082,not_worse
+winered,interval_score_outlier_iforest,CREDO (adaptive),3.388623077181836,0.004184317694467143,not_worse
+winered,interval_score_outlier_iforest,CREDO (fixed),3.374503084216515,0.0,best
+winered,interval_score_outlier_iforest,EPICScore,3.506146471802726,0.03901119195947511,not_worse
+winered,interval_score_outlier_iforest,UACQR-P,3.40748612254858,0.009774191194649173,not_worse
+winered,interval_score_outlier_iforest,UACQR-S,3.44314476966808,0.020341272103920005,not_worse
+winered,interval_score_outlier_lof,CQR,3.2480654069781303,0.035893250238511865,not_worse
+winered,interval_score_outlier_lof,CQR-r,3.2355290218990875,0.03189506822596022,not_worse
+winered,interval_score_outlier_lof,CREDO (adaptive),3.182956486452861,0.015128307772285243,not_worse
+winered,interval_score_outlier_lof,CREDO (fixed),3.1632431089878077,0.008841194645936135,not_worse
+winered,interval_score_outlier_lof,EPICScore,3.247703740926025,0.03577790544852966,not_worse
+winered,interval_score_outlier_lof,UACQR-P,3.135521354377269,0.0,best
+winered,interval_score_outlier_lof,UACQR-S,3.193495044520739,0.018489330350927924,not_worse
+winered,interval_score_q4_iforest,CQR,3.4763231486859207,0.015439261548444883,not_worse
+winered,interval_score_q4_iforest,CQR-r,3.5020690022291974,0.02295966439701269,
+winered,interval_score_q4_iforest,CREDO (adaptive),3.428100030177172,0.001353215529795282,not_worse
+winered,interval_score_q4_iforest,CREDO (fixed),3.4234673410055763,0.0,best
+winered,interval_score_q4_iforest,EPICScore,3.482360063821954,0.017202653611142482,
+winered,interval_score_q4_iforest,UACQR-P,3.4669964088737206,0.01271490671073816,not_worse
+winered,interval_score_q4_iforest,UACQR-S,3.4529995990688813,0.00862641734874292,not_worse
+winered,interval_score_q4_knn,CQR,3.4623986504673963,0.026802899631426014,
+winered,interval_score_q4_knn,CQR-r,3.477614245236948,0.03131520985511549,
+winered,interval_score_q4_knn,CREDO (adaptive),3.3883045800803533,0.004829691460079166,
+winered,interval_score_q4_knn,CREDO (fixed),3.372018769824505,0.0,best
+winered,interval_score_q4_knn,EPICScore,3.467004360056308,0.02816876082713682,
+winered,interval_score_q4_knn,UACQR-P,3.45989803379774,0.026061321117085257,
+winered,interval_score_q4_knn,UACQR-S,3.426943746079829,0.016288455078256492,
+winered,width,CQR,1.9741542968153951,0.022513476281055933,
+winered,width,CQR-r,1.99864375686062,0.03519779531502576,
+winered,width,CREDO (adaptive),2.031550300334608,0.05224174381198954,
+winered,width,CREDO (fixed),2.0652623258054263,0.06970289181457923,
+winered,width,EPICScore,2.0324207256734006,0.05269258073008043,
+winered,width,UACQR-P,1.9306878027617933,0.0,best
+winered,width,UACQR-S,1.9875951055536,0.029475144925245056,
+winewhite,interval_score,CQR,2.952345334388771,0.021492268823556593,
+winewhite,interval_score,CQR-r,2.959176742449608,0.023855891546834096,
+winewhite,interval_score,CREDO (adaptive),2.9608541616195536,0.024436267661280375,
+winewhite,interval_score,CREDO (fixed),2.983090237140656,0.03212980505652041,
+winewhite,interval_score,EPICScore,2.9526573345453486,0.021600218846917096,
+winewhite,interval_score,UACQR-P,2.890227781938047,0.0,best
+winewhite,interval_score,UACQR-S,2.947732108560934,0.019896122714704312,
+winewhite,interval_score_outlier_iforest,CQR,3.852643083638074,0.022023761813790843,not_worse
+winewhite,interval_score_outlier_iforest,CQR-r,3.856943628066069,0.023164604216974638,not_worse
+winewhite,interval_score_outlier_iforest,CREDO (adaptive),3.7979513199202968,0.007515207327531304,not_worse
+winewhite,interval_score_outlier_iforest,CREDO (fixed),3.8268718913598936,0.015187216017365612,not_worse
+winewhite,interval_score_outlier_iforest,EPICScore,3.854768013822979,0.022587460317395225,not_worse
+winewhite,interval_score_outlier_iforest,UACQR-P,3.769621830319061,0.0,best
+winewhite,interval_score_outlier_iforest,UACQR-S,3.842823590600676,0.019418860452487197,not_worse
+winewhite,interval_score_outlier_lof,CQR,3.4808078740527044,0.03023823312195728,
+winewhite,interval_score_outlier_lof,CQR-r,3.482900341814509,0.030857554948322985,
+winewhite,interval_score_outlier_lof,CREDO (adaptive),3.4612571136268597,0.024451662415927,
+winewhite,interval_score_outlier_lof,CREDO (fixed),3.4817340797678558,0.03051236848765737,
+winewhite,interval_score_outlier_lof,EPICScore,3.465982946138145,0.0258503990060015,
+winewhite,interval_score_outlier_lof,UACQR-P,3.3786436594424605,0.0,best
+winewhite,interval_score_outlier_lof,UACQR-S,3.473263412213316,0.028005247758643437,
+winewhite,interval_score_q4_iforest,CQR,3.269058921493508,0.027397743897710658,
+winewhite,interval_score_q4_iforest,CQR-r,3.27758057370091,0.030075923295029616,
+winewhite,interval_score_q4_iforest,CREDO (adaptive),3.294554187990648,0.03541037992180085,
+winewhite,interval_score_q4_iforest,CREDO (fixed),3.299468524447119,0.036954854435532036,
+winewhite,interval_score_q4_iforest,EPICScore,3.2575244867293462,0.02377270912824825,
+winewhite,interval_score_q4_iforest,UACQR-P,3.1818825191220013,0.0,best
+winewhite,interval_score_q4_iforest,UACQR-S,3.2581222256036715,0.023960566118798043,
+winewhite,interval_score_q4_knn,CQR,3.372373837551411,0.02416051672026187,
+winewhite,interval_score_q4_knn,CQR-r,3.3821421676133485,0.02712707334940223,
+winewhite,interval_score_q4_knn,CREDO (adaptive),3.3962697656442384,0.03141750163413781,
+winewhite,interval_score_q4_knn,CREDO (fixed),3.392740361340286,0.03034565233457287,
+winewhite,interval_score_q4_knn,EPICScore,3.360629846948292,0.020593969218760222,
+winewhite,interval_score_q4_knn,UACQR-P,3.292817661386704,0.0,best
+winewhite,interval_score_q4_knn,UACQR-S,3.3597516611718827,0.020327271859016616,
+winewhite,width,CQR,2.164884185231461,0.04461509249275886,
+winewhite,width,CQR-r,2.178539791143962,0.05120429118091274,
+winewhite,width,CREDO (adaptive),2.2555623570365624,0.08836975958924964,
+winewhite,width,CREDO (fixed),2.3238043566723268,0.12129836761720436,
+winewhite,width,EPICScore,2.185462639930848,0.054544752705441235,
+winewhite,width,UACQR-P,2.0724228481759828,0.0,best
+winewhite,width,UACQR-S,2.184761608647475,0.05420648617648949,
