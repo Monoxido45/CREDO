@@ -8,8 +8,8 @@ DATASETS=("$@")
 
 # Safety check
 if [ -z "$CORE_RANGE" ] || [ ${#DATASETS[@]} -eq 0 ]; then
-    echo "Usage: ./lancar.sh <cores> <dataset1> <dataset2> ..."
-    echo "Example: ./lancar.sh 0-3 concrete energy"
+    echo "Usage: ./run_specific_experiment.sh <cores> <dataset1> <dataset2> ..."
+    echo "Example: ./run_specific_experiment.sh 0-3 concrete energy"
     exit 1
 fi
 
